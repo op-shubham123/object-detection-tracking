@@ -1,0 +1,4 @@
+model,device,frames,mean_ms,prediction_fps
+yolov8n.pt,cpu,100,30.28,33.02
+yolov8s.pt,cpu,100,67.49,14.82
+yolov8m.pt,cpu,100,156.33,6.4
