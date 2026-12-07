@@ -39,8 +39,3 @@ Compares YOLOv8n/s/m on the same video prefix after warmup. Writes measured pred
 
 ## Limitations
 Counts are per frame, not lifetime unique counts. Tracking IDs can change after occlusion. Pretrained model supports 80 COCO classes, but detection is not guaranteed. This is a perception prototype, not a complete autonomous robot. Model weights and dependencies are downloaded separately. Review Ultralytics licensing before redistribution or commercial use.
-
-## Resume (after running and verifying)
-- Developed a real-time computer vision prototype using pretrained YOLOv8 and OpenCV for object detection and visualization.
-- Integrated ByteTrack to maintain object identities across frames and implemented movement trails, object counting and FPS monitoring.
-- Compared model inference latency and throughput on identical video inputs (include only after running benchmark).
